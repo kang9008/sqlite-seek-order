@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "sources": [{"name": "cursor", "path": "./guides"}],
+  "output": {"path": "./.local/notes.knolo"},
+  "query": {"topK": 3}
+}

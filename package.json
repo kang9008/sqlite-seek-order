@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.4",
+    "@knolo/mcp": "0.2.4"
+  }
+}
