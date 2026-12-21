@@ -1,0 +1,3 @@
+*.jar
+.cpcache/
+.clj-kondo/
